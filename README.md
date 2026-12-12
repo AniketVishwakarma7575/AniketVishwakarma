@@ -89,13 +89,17 @@ An AI-powered construction document processing application that converts handwri
 
 ### CodeMentor (Klyro) — AI Code Review Platform
 
-An AI-powered code review and security analysis platform designed to help developers understand and improve their code.
+[Open Klyro](https://klyro-polish.vercel.app/) · Browser app and Windows desktop app
+
+Klyro is an AI-powered code review tool built to turn code findings into clear, actionable fixes. It highlights issues by severity, explains why a finding matters, and lets developers inspect a suggested diff before applying it.
 
 **Tech:** Node.js · TypeScript · NestJS · MongoDB · Redis · BullMQ · Docker · Claude API<br>
-**Status:** In development
+**Availability:** Live in the browser · Windows 10/11 (64-bit) desktop app
 
-- Reviews and analyzes code, explaining potential bugs and security issues.
-- Provides suggested fixes with a focus on code quality and architecture.
+- Groups findings by severity and keeps them connected to the relevant file and code.
+- Explains risky patterns, including unsafe SQL construction, and why they matter.
+- Offers suggested code changes that developers can review before applying.
+- Available as a browser app, with a Windows desktop download for 64-bit Windows 10/11.
 
 ### CIBIL-RegBot — AI-Powered Compliance Assistant
 
