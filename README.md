@@ -19,7 +19,7 @@
 
 I'm a developer passionate about building practical web applications, backend systems, REST APIs, and AI-powered solutions. I enjoy turning ideas into working products and continuously improving my skills through real-world projects and hands-on development.
 
-- 🔭 Currently working on **CodeMentor AI**
+- 🔭 Currently working on **CodeMentor (Klyro)**
 - 💻 Interested in backend development, full-stack development, and AI integration
 - 🌱 Learning about scalable backend architecture, system design, and cloud deployment
 - 🤝 Open to backend and full-stack development opportunities
@@ -87,7 +87,7 @@ An AI-powered construction document processing application that converts handwri
 - Processes handwritten construction measurement forms and multi-page PDFs.
 - Converts extracted information into structured JSON using AI-powered OCR.
 
-### CodeMentor AI — AI Code Review Platform
+### CodeMentor (Klyro) — AI Code Review Platform
 
 An AI-powered code review and security analysis platform designed to help developers understand and improve their code.
 
