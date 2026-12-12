@@ -175,11 +175,6 @@
 
 ---
 
-## 🎯 Open To Opportunities
-
-> [!TIP]
-> Currently open to **Backend Developer** and **Full-Stack Developer** roles focused on **Node.js, Express.js, Python, React.js, REST API Design, Database Systems, and AI-Powered Applications**.
-
 <div align="center">
 
 ### 💡 *"Build useful things, keep learning, solve real problems, and improve with every project."*
